@@ -24,4 +24,3 @@ Object.keys()
       
 Object.prototype.propertyIsEnumerable()
 判断指定属性是否可枚举，内部属性设置参见 ECMAScript DontEnum attribute 。      
-[参考文档](http://blog.csdn.net/sinat_17775997/article/details/52297012)
